@@ -73,8 +73,6 @@ h1{font:normal clamp(49px,min(5vw,8.4vh),108px)/1 MaShan,var(--song);writing-mod
   .panel:has(.actions:hover) .art img{transform:scale(1.025)}
 }
 @media(prefers-reduced-motion:no-preference){
-  @view-transition{navigation:auto}
-  ::view-transition-group(root){animation-duration:.38s}
   dialog[open]{animation:fade-in .25s ease-out}
   @keyframes fade-in{from{opacity:0}to{opacity:1}}
 }
